@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6F263D" />
+  <title>Aarav &amp; Meera — A Celebration of Forever | 20 February 2027</title>
+  <meta
+    name="description"
+    content="You are cordially invited to the Royal Rajasthani wedding celebration of Aarav Rajesh Sharma &amp; Meera Anil Deshmukh on Saturday, 20 February 2027 at The Royal Orchid Palace, Jaipur."
+  />
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, DM Sans, Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="intro-locked">
+
+  <!-- Ambient Floating Petals & Gold Particles Layer -->
+  <div class="ambient-particles" id="ambientParticles" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       SECTION 1: CINEMATIC OPENING EXPERIENCE (3D Invitation Book Cover)
+       ===================================================================== -->
+  <section
+    id="opening-cover"
+    class="opening-overlay"
+    aria-label="Wedding Invitation Book Cover"
+  >
+    <div class="opening-backdrop"></div>
+    <div class="opening-glow" aria-hidden="true"></div>
+
+    <button
+      type="button"
+      id="skipIntroBtn"
+      class="skip-intro-btn"
+      aria-label="Skip opening animation and view invitation"
+    >
+      Skip Intro
+    </button>
+
+    <div class="book-stage">
+      <div
+        id="invitationBook"
+        class="invitation-book"
+        role="button"
+        tabindex="0"
+        aria-label="Tap to open Aarav and Meera's wedding invitation"
+      >
+        <!-- Inner Page (revealed as front cover turns) -->
+        <div class="book-inner-page" aria-hidden="true">
+          <div class="inner-frame">
+            <span class="inner-kicker">Shubh Vivah</span>
+            <p class="inner-script">Two Hearts, One Destiny</p>
+            <div class="inner-monogram">A &amp; M</div>
+            <p class="inner-date">20 February 2027 · Jaipur</p>
+          </div>
+        </div>
+
+        <!-- Front Cover Leaf (rotates in 3D) -->
+        <div class="book-front-cover">
+          <div class="cover-paper-texture"></div>
+          <div class="cover-outer-border">
+            <div class="cover-inner-border">
+              <!-- Delicate Floral Corner Ornaments -->
+              <svg class="corner-ornament corner-tl" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M6 74C6 36 36 6 74 6" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 66C14 38 38 14 66 14" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 3" />
+                <path d="M20 20C28 18 33 24 27 29C21 34 15 28 20 20Z" stroke="currentColor" stroke-width="1" fill="currentColor" fill-opacity="0.12" />
+                <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+                <path d="M35 11C39 11 42 14 39 17C36 20 32 16 35 11Z" stroke="currentColor" stroke-width="0.9" />
+                <path d="M11 35C11 39 14 42 17 39C20 36 16 32 11 35Z" stroke="currentColor" stroke-width="0.9" />
+              </svg>
+              <svg class="corner-ornament corner-tr" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M6 74C6 36 36 6 74 6" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 66C14 38 38 14 66 14" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 3" />
+                <path d="M20 20C28 18 33 24 27 29C21 34 15 28 20 20Z" stroke="currentColor" stroke-width="1" fill="currentColor" fill-opacity="0.12" />
+                <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+                <path d="M35 11C39 11 42 14 39 17C36 20 32 16 35 11Z" stroke="currentColor" stroke-width="0.9" />
+                <path d="M11 35C11 39 14 42 17 39C20 36 16 32 11 35Z" stroke="currentColor" stroke-width="0.9" />
+              </svg>
+              <svg class="corner-ornament corner-bl" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M6 74C6 36 36 6 74 6" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 66C14 38 38 14 66 14" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 3" />
+                <path d="M20 20C28 18 33 24 27 29C21 34 15 28 20 20Z" stroke="currentColor" stroke-width="1" fill="currentColor" fill-opacity="0.12" />
+                <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+                <path d="M35 11C39 11 42 14 39 17C36 20 32 16 35 11Z" stroke="currentColor" stroke-width="0.9" />
+                <path d="M11 35C11 39 14 42 17 39C20 36 16 32 11 35Z" stroke="currentColor" stroke-width="0.9" />
+              </svg>
+              <svg class="corner-ornament corner-br" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M6 74C6 36 36 6 74 6" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 66C14 38 38 14 66 14" stroke="currentColor" stroke-width="0.8" stroke-dasharray="2 3" />
+                <path d="M20 20C28 18 33 24 27 29C21 34 15 28 20 20Z" stroke="currentColor" stroke-width="1" fill="currentColor" fill-opacity="0.12" />
+                <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+                <path d="M35 11C39 11 42 14 39 17C36 20 32 16 35 11Z" stroke="currentColor" stroke-width="0.9" />
+                <path d="M11 35C11 39 14 42 17 39C20 36 16 32 11 35Z" stroke="currentColor" stroke-width="0.9" />
+              </svg>
+
+              <!-- Cover Content -->
+              <div class="cover-content">
+                <div class="embossed-monogram" aria-label="Wedding Monogram A and M">
+                  <svg class="monogram-wreath" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                    <circle cx="60" cy="60" r="52" stroke="currentColor" stroke-width="0.9" stroke-dasharray="3 3" />
+                    <circle cx="60" cy="60" r="46" stroke="currentColor" stroke-width="1.2" />
+                    <path d="M60 4L64 11L60 15L56 11L60 4Z" fill="currentColor" />
+                    <path d="M60 116L64 109L60 105L56 109L60 116Z" fill="currentColor" />
+                  </svg>
+                  <span class="monogram-letters">A &amp; M</span>
+                </div>
+
+                <p class="cover-kicker">You Are Cordially Invited</p>
+                <div class="cover-divider" aria-hidden="true"><span></span><i></i><span></span></div>
+                <h1 class="cover-heading">The Wedding Celebration</h1>
+                <p class="cover-couple">Aarav &amp; Meera</p>
+                <p class="cover-subdate">20 February 2027 · Jaipur</p>
+
+                <div class="cover-tap-prompt">
+                  <span class="tap-ring" aria-hidden="true"></span>
+                  <span>Tap to Open Your Invitation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Editorial Experience -->
+  <main id="invitationMain" class="invitation-main">
+
+    <!-- Subtle Sticky Editorial Top Bar (appears on scroll) -->
+    <header class="editorial-topbar" id="editorialTopbar" aria-label="Invitation Quick Navigation">
+      <div class="topbar-inner">
+        <a href="#hero" class="topbar-brand">A &amp; M</a>
+        <nav class="topbar-links" aria-label="Sections">
+          <a href="#functions">Celebrations</a>
+          <a href="#story">Story</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#venue">Venue</a>
+          <a href="#rsvp">RSVP</a>
+        </nav>
+        <a href="#rsvp" class="topbar-rsvp-pill">RSVP</a>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         SECTION 2: HERO / COUPLE INTRODUCTION
+         ===================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img
+          src="assets/images/palace-venue.jpg"
+          alt=""
+          class="hero-bg-image"
+          loading="eager"
+        />
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="hero-gold-frame">
+        <div class="hero-container">
+          <p class="hero-families reveal-item">Together with their families</p>
+
+          <div class="hero-arch-wrapper reveal-item">
+            <div class="jharokha-arch-frame">
+              <svg class="arch-crown-ornament" viewBox="0 0 180 48" fill="none" aria-hidden="true">
+                <path d="M10 42C45 40 72 24 90 6C108 24 135 40 170 42" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="90" cy="6" r="3" fill="currentColor" />
+                <circle cx="54" cy="28" r="1.8" fill="currentColor" />
+                <circle cx="126" cy="28" r="1.8" fill="currentColor" />
+              </svg>
+              <div class="arch-photo-mask">
+                <img
+                  src="assets/images/hero-couple.jpg"
+                  alt="Aarav and Meera in Royal Rajasthani wedding attire under a Jaipur palace arch"
+                  class="hero-couple-photo"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-editorial-copy">
+            <span class="hero-wedding-title reveal-item">Aarav Weds Meera · Royal Rajasthani Celebration</span>
+            <h1 class="hero-couple-names reveal-item">
+              Aarav <span class="heart-accent" aria-label="and">❤️</span> Meera
+            </h1>
+
+            <p class="hero-quote reveal-item">“Two hearts, one beautiful journey.”</p>
+            <p class="hero-request reveal-item">
+              Request the pleasure of your company as they begin their forever.
+            </p>
+
+            <div class="hero-meta-strip reveal-item">
+              <span>20 February 2027</span>
+              <span class="meta-dot" aria-hidden="true">◆</span>
+              <span>The Royal Orchid Palace, Jaipur</span>
+            </div>
+
+            <!-- Editorial Bride & Groom Profile Cards -->
+            <div class="couple-profiles-grid reveal-item">
+              <article class="profile-card">
+                <span class="profile-role">The Groom</span>
+                <h2 class="profile-name">Aarav Rajesh Sharma</h2>
+                <p class="profile-bio">28 · Software Engineer · Jaipur</p>
+                <p class="profile-lineage">Son of Rajesh Sharma &amp; Sunita Sharma</p>
+              </article>
+              <div class="profile-crest" aria-hidden="true">
+                <span>#AaravKiMeera</span>
+              </div>
+              <article class="profile-card">
+                <span class="profile-role">The Bride</span>
+                <h2 class="profile-name">Meera Anil Deshmukh</h2>
+                <p class="profile-bio">25 · Interior Designer · Pune</p>
+                <p class="profile-lineage">Daughter of Anil Deshmukh &amp; Kavita Deshmukh</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#date-reveal" class="hero-scroll-cue" aria-label="Scroll to interactive date reveal">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M12 5v14M6 13l6 6 6-6" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: INTERACTIVE PULLABLE DATE REVEAL
+         ===================================================================== -->
+    <section id="date-reveal" class="section-pad date-reveal-section">
+      <div class="container narrow-container">
+        <div class="reveal-header reveal-item">
+          <span class="section-eyebrow">An Heirloom Moment</span>
+          <h2 class="section-title" id="pullPromptHeading">Something Beautiful Awaits</h2>
+          <p class="section-subtitle" id="pullPromptSubtitle">Pull to Reveal the Wedding Date</p>
+        </div>
+
+        <div class="tassel-stage" id="tasselStage">
+          <!-- Hanging Gold Tassel Cord -->
+          <div class="tassel-anchor" aria-hidden="true"></div>
+          <div
+            id="tasselHandle"
+            class="tassel-handle"
+            role="button"
+            tabindex="0"
+            aria-label="Drag downward or tap to unveil the wedding date"
+          >
+            <div class="tassel-cord" id="tasselCord"></div>
+            <div class="tassel-knot">
+              <svg viewBox="0 0 64 110" fill="none" class="tassel-svg" aria-hidden="true">
+                <circle cx="32" cy="12" r="7" fill="#B89556" stroke="#8E6B36" stroke-width="1.5" />
+                <path d="M22 24C22 19 42 19 42 24L45 36H19L22 24Z" fill="#6F263D" stroke="#B89556" stroke-width="1.4" />
+                <rect x="20" y="34" width="24" height="5" rx="2" fill="#B89556" />
+                <path d="M22 39L16 102M26 39L23 105M30 39L29 107M34 39L35 107M38 39L41 105M42 39L48 102" stroke="#B89556" stroke-width="2" stroke-linecap="round" />
+                <circle cx="32" cy="30" r="2.5" fill="#FFFDF8" />
+              </svg>
+              <span class="tassel-pill-label" id="tasselLabel">Pull Down</span>
+            </div>
+          </div>
+
+          <!-- Unfolding Ornamental Scroll Panel -->
+          <div class="date-scroll-panel" id="dateScrollPanel" aria-live="polite">
+            <div class="scroll-roller scroll-roller-top" aria-hidden="true"></div>
+            <div class="scroll-body">
+              <div class="ornamental-divider" aria-hidden="true"><span>✦</span></div>
+              <p class="revealed-day">SATURDAY</p>
+              <h3 class="revealed-date">20 FEBRUARY 2027</h3>
+              <p class="revealed-time">Wedding Ceremony — 7:30 PM</p>
+              <p class="revealed-venue">Traditional Hindu Wedding · The Royal Orchid Palace, Jaipur</p>
+              <div class="ornamental-divider" aria-hidden="true"><span>✦</span></div>
+            </div>
+            <div class="scroll-roller scroll-roller-bottom" aria-hidden="true"></div>
+          </div>
+
+          <button
+            type="button"
+            id="tapRevealBtn"
+            class="btn-outline-gold tap-reveal-alt"
+          >
+            Tap to Unfold Scroll
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: LIVE WEDDING COUNTDOWN
+         ===================================================================== -->
+    <section id="countdown" class="section-pad countdown-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">20 February 2027 · 7:30 PM IST</span>
+          <h2 class="section-title">Counting Every Moment Until Forever</h2>
+        </div>
+
+        <div id="countdownGrid" class="countdown-grid reveal-item" aria-live="off">
+          <div class="countdown-card">
+            <span class="countdown-number" id="cdDays">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-card">
+            <span class="countdown-number" id="cdHours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-card">
+            <span class="countdown-number" id="cdMinutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-sep" aria-hidden="true">:</div>
+          <div class="countdown-card">
+            <span class="countdown-number" id="cdSeconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <div id="countdownCelebration" class="countdown-celebration" hidden>
+          <p class="celebration-banner">The Celebration Has Begun!</p>
+        </div>
+
+        <!-- =====================================================================
+             SECTION 5: ADD TO CALENDAR
+             ===================================================================== -->
+        <div class="calendar-cta-wrap reveal-item">
+          <button type="button" id="saveCalendarBtn" class="btn-royal-gold">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M16 3v4M8 3v4M3 10h18" />
+            </svg>
+            <span>Save Our Special Day</span>
+          </button>
+          <p class="calendar-note" id="calendarStatus">
+            Downloads an .ics invite for 20 Feb 2027, 7:30 PM – 10:00 PM IST
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: WEDDING FUNCTIONS & DRESS CODE
+         ===================================================================== -->
+    <section id="functions" class="section-pad functions-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Three Days of Royal Festivities</span>
+          <h2 class="section-title">Celebrations Before Forever</h2>
+          <p class="section-subtitle">Every moment, a memory waiting to happen.</p>
+        </div>
+
+        <!-- Event Tabs & Day Filter -->
+        <div class="events-controls reveal-item">
+          <div class="event-tabs" role="tablist" aria-label="Select Wedding Function">
+            <button type="button" class="event-tab is-active" role="tab" aria-selected="true" data-event-index="0">Mehendi</button>
+            <button type="button" class="event-tab" role="tab" aria-selected="false" data-event-index="1">Haldi</button>
+            <button type="button" class="event-tab" role="tab" aria-selected="false" data-event-index="2">Sangeet</button>
+            <button type="button" class="event-tab" role="tab" aria-selected="false" data-event-index="3">Baraat</button>
+            <button type="button" class="event-tab" role="tab" aria-selected="false" data-event-index="4">Wedding</button>
+            <button type="button" class="event-tab" role="tab" aria-selected="false" data-event-index="5">Reception</button>
+          </div>
+          <div class="event-arrows">
+            <button type="button" id="prevEventBtn" class="circle-arrow-btn" aria-label="Previous wedding event">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+            <button type="button" id="nextEventBtn" class="circle-arrow-btn" aria-label="Next wedding event">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Swipeable Track on Mobile / Editorial Grid on Desktop -->
+        <div class="events-carousel-viewport">
+          <div class="events-track" id="eventsTrack">
+
+            <!-- Event 1: Mehendi -->
+            <article class="event-card theme-mehendi is-active" data-index="0">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M32 8C24 20 18 28 18 38C18 46.5 24.5 53 32 53C39.5 53 46 46.5 46 38C46 28 40 20 32 8Z" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M32 18V47M24 34C27 32 30 35 32 38C34 35 37 32 40 34" stroke="currentColor" stroke-width="1.3" />
+                  <circle cx="32" cy="28" r="2.2" fill="currentColor" />
+                  <circle cx="26" cy="42" r="1.6" fill="currentColor" />
+                  <circle cx="38" cy="42" r="1.6" fill="currentColor" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Thursday · 18 February 2027</span>
+              <h3 class="event-name">Mehendi Ceremony</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>11:00 AM – 2:00 PM</dd></div>
+                <div><dt>Venue</dt><dd>Garden Courtyard</dd></div>
+                <div><dt>Dress Code</dt><dd>Traditional Indian</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-emerald"></span>Emerald Green</dd></div>
+              </dl>
+            </article>
+
+            <!-- Event 2: Haldi -->
+            <article class="event-card theme-haldi" data-index="1">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M16 32H48C48 43 41 50 32 50C23 50 16 43 16 32Z" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M13 32H51" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  <circle cx="32" cy="20" r="5" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M32 11V13M32 27V29M23 20H25M39 20H41M26 14L27.5 15.5M38 14L36.5 15.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Friday · 19 February 2027</span>
+              <h3 class="event-name">Haldi Ceremony</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>10:00 AM – 12:00 PM</dd></div>
+                <div><dt>Venue</dt><dd>Poolside Lawn</dd></div>
+                <div><dt>Dress Code</dt><dd>Traditional Festive</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-yellow"></span>Yellow</dd></div>
+              </dl>
+            </article>
+
+            <!-- Event 3: Sangeet -->
+            <article class="event-card theme-sangeet" data-index="2">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M24 46V19L46 14V41" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="19" cy="46" r="5" stroke="currentColor" stroke-width="1.5" />
+                  <circle cx="41" cy="41" r="5" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M15 16L17 20L21 22L17 24L15 28L13 24L9 22L13 20L15 16Z" stroke="currentColor" stroke-width="1.2" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Friday · 19 February 2027</span>
+              <h3 class="event-name">Sangeet Night</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>7:00 PM – 11:00 PM</dd></div>
+                <div><dt>Venue</dt><dd>Royal Ballroom</dd></div>
+                <div><dt>Dress Code</dt><dd>Glamorous Indian Festive</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-royalblue"></span>Royal Blue &amp; Gold</dd></div>
+              </dl>
+            </article>
+
+            <!-- Event 4: Baraat -->
+            <article class="event-card theme-baraat" data-index="3">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M14 48H50M18 48V28C18 19 25 14 32 14C39 14 46 19 46 28V48" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M24 48V33C24 27 28 24 32 24C36 24 40 27 40 33V48" stroke="currentColor" stroke-width="1.3" />
+                  <circle cx="32" cy="10" r="2.2" fill="currentColor" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Saturday · 20 February 2027</span>
+              <h3 class="event-name">Baraat</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>6:00 PM</dd></div>
+                <div><dt>Venue</dt><dd>Main Entrance</dd></div>
+                <div><dt>Dress Code</dt><dd>Traditional Indian</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-ivory"></span>Ivory &amp; Gold</dd></div>
+              </dl>
+            </article>
+
+            <!-- Event 5: Wedding Ceremony -->
+            <article class="event-card theme-wedding" data-index="4">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M12 22L32 11L52 22" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                  <path d="M18 22V50M46 22V50M12 50H52" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M32 30C28 35 27 40 32 45C37 40 36 35 32 30Z" stroke="currentColor" stroke-width="1.4" />
+                  <path d="M24 25C28 29 36 29 40 25" stroke="currentColor" stroke-width="1.2" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Saturday · 20 February 2027</span>
+              <h3 class="event-name">Wedding Ceremony</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>7:30 PM – 10:00 PM</dd></div>
+                <div><dt>Venue</dt><dd>Main Wedding Lawn</dd></div>
+                <div><dt>Dress Code</dt><dd>Traditional Ethnic</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-redgold"></span>Red &amp; Gold</dd></div>
+              </dl>
+            </article>
+
+            <!-- Event 6: Dinner & Reception -->
+            <article class="event-card theme-reception" data-index="5">
+              <div class="event-card-accent"></div>
+              <div class="event-illustration" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M32 10V18M20 22H44M16 28C22 22 42 22 48 28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                  <circle cx="20" cy="34" r="2" fill="currentColor" />
+                  <circle cx="32" cy="37" r="2.2" fill="currentColor" />
+                  <circle cx="44" cy="34" r="2" fill="currentColor" />
+                  <path d="M22 48H42" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="event-day-badge">Saturday · 20 February 2027</span>
+              <h3 class="event-name">Dinner &amp; Reception</h3>
+              <dl class="event-meta">
+                <div><dt>Time</dt><dd>8:30 PM onwards</dd></div>
+                <div><dt>Venue</dt><dd>Royal Ballroom</dd></div>
+                <div><dt>Dress Code</dt><dd>Formal Indian</dd></div>
+                <div><dt>Colour Theme</dt><dd><span class="swatch swatch-blackgold"></span>Black &amp; Gold</dd></div>
+              </dl>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Mobile Carousel Dots -->
+        <div class="event-dots" id="eventDots" role="tablist" aria-label="Event carousel dots">
+          <button type="button" class="event-dot is-active" data-event-index="0" aria-label="Mehendi Ceremony"></button>
+          <button type="button" class="event-dot" data-event-index="1" aria-label="Haldi Ceremony"></button>
+          <button type="button" class="event-dot" data-event-index="2" aria-label="Sangeet Night"></button>
+          <button type="button" class="event-dot" data-event-index="3" aria-label="Baraat"></button>
+          <button type="button" class="event-dot" data-event-index="4" aria-label="Wedding Ceremony"></button>
+          <button type="button" class="event-dot" data-event-index="5" aria-label="Dinner and Reception"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: OUR LOVE STORY
+         ===================================================================== -->
+    <section id="story" class="section-pad story-section">
+      <div class="container narrow-container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Jaipur Meets Pune</span>
+          <h2 class="section-title">Every Love Story Is Beautiful</h2>
+          <p class="section-subtitle">But ours is our favourite.</p>
+          <p class="story-lead">
+            “Two different cities, two different journeys, one beautiful destiny.”
+          </p>
+        </div>
+
+        <div class="story-timeline">
+          <div class="timeline-spine" aria-hidden="true"></div>
+
+          <article class="story-milestone reveal-item">
+            <div class="milestone-marker" aria-hidden="true"><span>I</span></div>
+            <div class="milestone-card">
+              <span class="milestone-year">2023</span>
+              <h3 class="milestone-title">The First Hello</h3>
+              <p class="milestone-detail">A mutual friend’s birthday party in 2023.</p>
+              <p class="milestone-caption">
+                “Sometimes the most beautiful stories begin with the simplest hello.”
+              </p>
+            </div>
+          </article>
+
+          <article class="story-milestone reveal-item">
+            <div class="milestone-marker" aria-hidden="true"><span>II</span></div>
+            <div class="milestone-card">
+              <span class="milestone-year">15 November 2026</span>
+              <h3 class="milestone-title">The Promise Forever</h3>
+              <p class="milestone-detail">Our Engagement Celebration.</p>
+              <p class="milestone-caption">
+                “One promise, two hearts, and a lifetime of dreams.”
+              </p>
+            </div>
+          </article>
+
+          <article class="story-milestone reveal-item">
+            <div class="milestone-marker" aria-hidden="true"><span>III</span></div>
+            <div class="milestone-card">
+              <span class="milestone-year">20 February 2027</span>
+              <h3 class="milestone-title">The Beginning of Forever</h3>
+              <p class="milestone-detail">Our Royal Rajasthani Wedding in Jaipur.</p>
+              <p class="milestone-caption">
+                “Today, tomorrow, and every day after.”
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 8: PHOTO GALLERY
+         ===================================================================== -->
+    <section id="gallery" class="section-pad gallery-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Cherished Chapters</span>
+          <h2 class="section-title">Moments Woven in Gold</h2>
+          <p class="section-subtitle">Tap any photograph to view in fullscreen, or swipe through our gallery.</p>
+        </div>
+
+        <div class="gallery-collage" id="galleryCollage">
+          <figure class="gallery-item gallery-item-arch gallery-span-tall reveal-item" data-gallery-index="0">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 1: The Promise of Forever">
+              <img src="assets/images/gallery-1-engagement.jpg" alt="Intimate engagement hands with bridal mehendi and gold rings" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Engagement</span>
+                <span class="caption-title">The Promise of Forever</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal-item" data-gallery-index="1">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 2: Emerald Courtyard Mehendi">
+              <img src="assets/images/gallery-2-mehendi.jpg" alt="Mehendi ceremony courtyard with emerald silk and marigold florals" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Mehendi</span>
+                <span class="caption-title">Emerald Courtyard Hues</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-item-arch reveal-item" data-gallery-index="2">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 3: Golden Haldi Morning">
+              <img src="assets/images/gallery-3-haldi.jpg" alt="Haldi celebration poolside with yellow marigold petals and brass bowls" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Haldi</span>
+                <span class="caption-title">Sunlit Marigold Morning</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-span-wide reveal-item" data-gallery-index="3">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 4: Royal Ballroom Sangeet">
+              <img src="assets/images/gallery-4-sangeet.jpg" alt="Couple dancing under chandeliers at the Sangeet night" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Sangeet Night</span>
+                <span class="caption-title">Rhythm Under Chandeliers</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal-item" data-gallery-index="4">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 5: The Royal Baraat">
+              <img src="assets/images/gallery-5-baraat.jpg" alt="Royal Indian Baraat arrival at sandstone palace entrance" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Baraat</span>
+                <span class="caption-title">Arrival at the Palace Gates</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-item-arch reveal-item" data-gallery-index="5">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 6: Sacred Wedding Mandap">
+              <img src="assets/images/gallery-6-mandap.jpg" alt="Traditional Hindu wedding mandap decorated with red roses and gold" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Sacred Vows</span>
+                <span class="caption-title">Beneath the Rose Mandap</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item reveal-item" data-gallery-index="6">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 7: Golden Hour Walk">
+              <img src="assets/images/gallery-7-couple-outdoor.jpg" alt="Aarav and Meera walking together along Jaipur palace colonnade" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Portraits</span>
+                <span class="caption-title">Golden Hour in Jaipur</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-item gallery-span-wide reveal-item" data-gallery-index="7">
+            <button type="button" class="gallery-trigger" aria-label="Open photo 8: Blessings of Our Families">
+              <img src="assets/images/gallery-8-family-celebration.jpg" alt="Family elders showering rose petals and blessings on the couple" loading="lazy" />
+              <figcaption class="gallery-caption">
+                <span class="caption-tag">Family</span>
+                <span class="caption-title">Showered in Blessings</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 9: WEDDING VENUE
+         ===================================================================== -->
+    <section id="venue" class="section-pad venue-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">The Destination</span>
+          <h2 class="section-title">Where Forever Begins</h2>
+        </div>
+
+        <div class="venue-editorial-grid">
+          <div class="venue-photo-frame reveal-item">
+            <div class="venue-arch-wrap">
+              <img
+                src="assets/images/palace-venue.jpg"
+                alt="The Royal Orchid Palace heritage courtyard in Jaipur illuminated at twilight"
+                class="venue-parallax-img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="venue-details-card reveal-item">
+            <div class="venue-pin-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M24 42C24 42 38 29.5 38 19C38 11.27 31.73 5 24 5C16.27 5 10 11.27 10 19C10 29.5 24 42 24 42Z" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="24" cy="19" r="5" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+
+            <span class="venue-tag">Royal Rajasthani Setting</span>
+            <h3 class="venue-name">The Royal Orchid Palace</h3>
+            <p class="venue-address">Tonk Road, Jaipur, Rajasthan – 302018</p>
+
+            <dl class="venue-meta-list">
+              <div>
+                <dt>Landmark</dt>
+                <dd>Near Jaipur International Airport</dd>
+              </div>
+              <div>
+                <dt>Parking</dt>
+                <dd>Available</dd>
+              </div>
+              <div>
+                <dt>Ceremony</dt>
+                <dd>Traditional Hindu Wedding · 7:30 PM – 10:00 PM</dd>
+              </div>
+            </dl>
+
+            <div class="venue-actions">
+              <a
+                href="https://maps.google.com/?q=Jaipur+Rajasthan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-royal-gold"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" />
+                  <circle cx="12" cy="9" r="2.5" />
+                </svg>
+                <span>Get Directions</span>
+              </a>
+              <p class="sample-map-note">
+                Sample map destination: Jaipur, Rajasthan (not a verified venue-specific pin)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10: FAMILY INVITATION
+         ===================================================================== -->
+    <section id="family" class="section-pad family-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Invitation By Sharma &amp; Deshmukh Family</span>
+          <h2 class="section-title">Together With Our Families</h2>
+        </div>
+
+        <div class="families-columns reveal-item">
+          <div class="family-column">
+            <span class="family-side-label">Groom’s Family</span>
+            <h3 class="family-parents">Rajesh Sharma &amp; Sunita Sharma</h3>
+            <p class="family-relation">Son of Rajesh Sharma &amp; Sunita Sharma</p>
+            <p class="family-child-name">Aarav Rajesh Sharma</p>
+          </div>
+
+          <div class="families-vertical-ornament" aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 3L19.5 12.5L29 16L19.5 19.5L16 29L12.5 19.5L3 16L12.5 12.5L16 3Z" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <span></span>
+          </div>
+
+          <div class="family-column">
+            <span class="family-side-label">Bride’s Family</span>
+            <h3 class="family-parents">Anil Deshmukh &amp; Kavita Deshmukh</h3>
+            <p class="family-relation">Daughter of Anil Deshmukh &amp; Kavita Deshmukh</p>
+            <p class="family-child-name">Meera Anil Deshmukh</p>
+          </div>
+        </div>
+
+        <!-- Family Blessings Section -->
+        <div class="blessings-box reveal-item">
+          <div class="ornamental-divider" aria-hidden="true"><span>✦</span></div>
+          <p class="blessings-quote">
+            “With the blessings and love of our elders, we invite you to be part of our happiness.”
+          </p>
+
+          <div class="blessings-grid">
+            <div class="blessing-group">
+              <h4>Groom’s Grandparents</h4>
+              <p>Mohan Lal Sharma &amp; Shanti Devi Sharma</p>
+            </div>
+            <div class="blessing-group">
+              <h4>Bride’s Grandparents</h4>
+              <p>Madhukar Deshmukh &amp; Lata Deshmukh</p>
+            </div>
+            <div class="blessing-group blessing-group-wide">
+              <h4>With Warm Regards From</h4>
+              <p>Vikram Sharma &amp; Pooja Sharma &nbsp;·&nbsp; Sandeep Deshmukh &amp; Neelam Deshmukh</p>
+            </div>
+          </div>
+          <div class="ornamental-divider" aria-hidden="true"><span>✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 11: RSVP SECTION
+         ===================================================================== -->
+    <section id="rsvp" class="section-pad rsvp-section">
+      <div class="container narrow-container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Kindly Respond by 10 February 2027</span>
+          <h2 class="section-title">We Would Love to Celebrate With You</h2>
+          <p class="section-subtitle">Your presence will make our celebration even more memorable.</p>
+        </div>
+
+        <div class="rsvp-card reveal-item">
+          <div class="rsvp-coordinator-bar">
+            <div>
+              <span class="coord-label">RSVP Person</span>
+              <strong>Rohan Sharma</strong>
+            </div>
+            <div>
+              <span class="coord-label">Contact</span>
+              <strong>+91 98765 43210</strong>
+            </div>
+            <div>
+              <span class="coord-label">RSVP Deadline</span>
+              <strong>10 February 2027</strong>
+            </div>
+          </div>
+
+          <form id="rsvpForm" class="rsvp-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guestName">Guest Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="Enter your full name"
+                  required
+                  autocomplete="name"
+                />
+                <span class="field-error" id="guestNameError"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="guestPhone">Phone Number <span aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="guestPhone"
+                  name="guestPhone"
+                  placeholder="+91 98765 43210"
+                  required
+                  autocomplete="tel"
+                />
+                <span class="field-error" id="guestPhoneError"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guestCount">Number of Guests <span aria-hidden="true">*</span></label>
+                <select id="guestCount" name="guestCount" required>
+                  <option value="">Select guests</option>
+                  <option value="1">1 Guest</option>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5+ Guests</option>
+                </select>
+                <span class="field-error" id="guestCountError"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="dietaryPref">Dietary Preference</label>
+                <select id="dietaryPref" name="dietaryPref">
+                  <option value="Vegetarian">Vegetarian</option>
+                  <option value="Jain Vegetarian">Jain Vegetarian</option>
+                  <option value="No Onion / No Garlic">No Onion / No Garlic</option>
+                  <option value="Special Dietary Note">Special Dietary Note (mention below)</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="form-field attendance-fieldset">
+              <legend>Will You Attend? <span aria-hidden="true">*</span></legend>
+              <div class="attendance-options">
+                <label class="radio-pill">
+                  <input type="radio" name="attending" value="Yes" required />
+                  <span>Yes, Joyfully Accepts</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="attending" value="No" />
+                  <span>No, Regretfully Declines</span>
+                </label>
+              </div>
+              <span class="field-error" id="attendingError"></span>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="guestMessage">Optional Message</label>
+              <textarea
+                id="guestMessage"
+                name="guestMessage"
+                rows="3"
+                placeholder="Share your blessings or arrival notes for the couple..."
+              ></textarea>
+            </div>
+
+            <div class="rsvp-actions">
+              <button type="submit" class="btn-royal-gold">Preview Demo RSVP</button>
+              <a
+                id="whatsappRsvpBtn"
+                href="https://wa.me/919876543210?text=Namaste%20Rohan%2C%20I%20am%20reaching%20out%20regarding%20Aarav%20%26%20Meera%27s%20Wedding%20on%2020%20February%202027."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline-gold"
+              >
+                Contact the Family
+              </a>
+            </div>
+          </form>
+
+          <!-- Honest Demo Confirmation Panel -->
+          <div id="rsvpConfirmation" class="rsvp-confirmation" hidden aria-live="polite">
+            <div class="confirmation-badge">Demo Submission Preview</div>
+            <h3 id="confirmationHeading">Thank You!</h3>
+            <p id="confirmationSummary"></p>
+            <p class="demo-disclaimer">
+              Note: This invitation is a static frontend demonstration without a backend server, so this form does not automatically transmit data to the family. To send your response directly, tap <strong>Contact the Family</strong> below to open WhatsApp with your details prefilled.
+            </p>
+            <div class="rsvp-actions">
+              <a
+                id="whatsappConfirmedBtn"
+                href="https://wa.me/919876543210"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-royal-gold"
+              >
+                Contact the Family on WhatsApp
+              </a>
+              <button type="button" id="editRsvpBtn" class="btn-outline-gold">Edit Response</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 12: ADDITIONAL WEDDING INFORMATION
+         ===================================================================== -->
+    <section id="info" class="section-pad info-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Guest Hospitality</span>
+          <h2 class="section-title">Wedding Notes &amp; Essentials</h2>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="13" cy="13" r="4" />
+                <circle cx="24" cy="14" r="3.2" />
+                <path d="M6 27c0-4 3.2-7 7-7s7 3 7 7M20 27c.5-3.2 2.8-5.5 5.8-5.5 2.8 0 4.8 2 5.2 5.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Guest Count</h3>
+            <p>Approximately 350</p>
+          </article>
+
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M18 30s-10-6.4-10-13.6C8 12.6 11 10 14.3 10c2 0 3.7 1.1 3.7 2.6C18 11.1 19.7 10 21.7 10 25 10 28 12.6 28 16.4 28 23.6 18 30 18 30z" />
+              </svg>
+            </div>
+            <h3>Children Welcome</h3>
+            <p>Yes</p>
+          </article>
+
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M7 28V14l11-6 11 6v14M4 28h28M15 28v-7h6v7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Accommodation</h3>
+            <p>Available Nearby</p>
+          </article>
+
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M18 8c5.5 3.5 9 8.5 9 14a9 9 0 0 1-18 0c0-5.5 3.5-10.5 9-14z" />
+                <path d="M18 14v15" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Food Preference</h3>
+            <p>Vegetarian</p>
+          </article>
+
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <rect x="7" y="7" width="22" height="22" rx="4" />
+                <path d="M14 24V12h5a4 4 0 0 1 0 8h-5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Parking</h3>
+            <p>Available</p>
+          </article>
+
+          <article class="info-card reveal-item">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path d="M18 7l3 5h5l-4 4 1.5 5.5L18 19l-5.5 2.5L14 16l-4-4h5l3-5z" stroke-linejoin="round" />
+                <path d="M10 27h16" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Dress Code</h3>
+            <p>Ethnic / Traditional</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 14: FINAL CLOSING SECTION
+         ===================================================================== -->
+    <footer id="closing" class="closing-section">
+      <div class="closing-ornament-frame">
+        <div class="container narrow-container">
+          <div class="closing-monogram reveal-item" aria-hidden="true">A &amp; M</div>
+
+          <h2 class="closing-headline reveal-item">
+            Two Souls. One Beautiful Journey. Forever Begins Here.
+          </h2>
+
+          <p class="closing-couple reveal-item">Aarav ❤️ Meera</p>
+          <p class="closing-date reveal-item">20 February 2027</p>
+
+          <div class="closing-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+
+          <p class="closing-thanks reveal-item">“Thank you for being a part of our happiness.”</p>
+          <p class="closing-signoff reveal-item">“With love, the Sharma &amp; Deshmukh Families.”</p>
+          <p class="closing-hashtag reveal-item">#AaravKiMeera</p>
+
+          <button type="button" id="backToTopBtn" class="back-to-top-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M12 19V5M6 11l6-6 6 6" />
+            </svg>
+            <span>Back to Top</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       SECTION 13: OPTIONAL BACKGROUND MUSIC TOGGLE
+       Configurable empty audio source — supply a licensed track path in
+       data-track-src (e.g. "assets/music/kesariya.mp3") when available.
+       ===================================================================== -->
+  <div class="music-widget" id="musicWidget">
+    <audio id="bgMusic" preload="none" loop data-track-title="Kesariya" data-track-src=""></audio>
+    <div class="music-toast" id="musicToast" role="status" aria-live="polite" hidden></div>
+    <button
+      type="button"
+      id="musicToggleBtn"
+      class="music-toggle-btn"
+      aria-pressed="false"
+      aria-label="Play wedding background music: Kesariya"
+    >
+      <span class="music-eq" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <svg class="music-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M9 18V6l11-2v12" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="17" cy="16" r="3" />
+      </svg>
+      <span class="music-btn-text" id="musicBtnText">Play · Kesariya</span>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       FULLSCREEN PHOTO LIGHTBOX
+       ===================================================================== -->
+  <div
+    id="photoLightbox"
+    class="lightbox-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Wedding Photo Lightbox"
+    hidden
+  >
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close photo gallery lightbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+
+    <button type="button" id="lightboxPrev" class="lightbox-nav lightbox-prev" aria-label="Previous photograph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+
+    <div class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImg" src="" alt="" class="lightbox-image" />
+      <div class="lightbox-caption-bar">
+        <span id="lightboxTag" class="lightbox-tag"></span>
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+        <span id="lightboxCounter" class="lightbox-counter">1 / 8</span>
+      </div>
+    </div>
+
+    <button type="button" id="lightboxNext" class="lightbox-nav lightbox-next" aria-label="Next photograph">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M9 18l6-6-6-6" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
